@@ -1,46 +1,57 @@
 ---
-title: "ShadowClaw Template"
+title: "xcalc"
 created: "1970-01-01T00:00:00Z"
 updated: "1970-01-01T00:00:00Z"
-slug: "shadow-claw-template"
+slug: "home"
 ---
 
-<article>
-  <h2>Welcome to ShadowClaw Template</h2>
+<article style="max-width: 42rem; margin: 0 auto; padding: 2rem">
+  <h1>xcalc</h1>
   <p>
-    This site is built with
-    <a href="https://github.com/xt-ml/shadow-claw">ShadowClaw</a> and published
-    automatically via Github Actions
+    The classic X11 <code>xcalc</code> calculator is running as a ShadowClaw
+    appliance. Alpine Linux, the calculator, and their X11 input/output all run
+    inside this browser; no remote desktop server is required.
   </p>
   <p>
-    Content lives in pages/main/ as plain markdown files. Pushing to main
-    triggers a build that pre-renders each page into a fast, static site.
+    This is the fallback interface shown after the kiosk is exited. It is not
+    the running calculator. Open
+    <a
+      href="/xcalc/?kiosk=1"
+      target="_top"
+      style="display: inline-flex; align-items: center; min-height: 45px"
+      >the kiosk</a
+    >
+    to return to xcalc.
   </p>
-
-  <h2>Pages</h2>
+  <p>
+    While the kiosk is open, click the corner reveal control to show maximize,
+    fullscreen, and exit controls, or press <kbd>Ctrl</kbd> + <kbd>Shift</kbd> +
+    <kbd>Alt</kbd> + <kbd>K</kbd> to return here.
+  </p>
+  <p>
+    The kiosk provisions the Alpine package with temporary package-network
+    access, stores it in a persistent browser-side disk, then runs with guest
+    networking disabled. It exposes VM status, X11 window discovery, waiting,
+    screenshots, and pointer/keyboard interaction through WebMCP.
+  </p>
   <ul>
-    <li><a href="/main/about/">About</a></li>
-  </ul>
-  <h2>How it works</h2>
-  <ol>
-    <li>Write markdown in pages/main/.</li>
-    <li>Optionally configure pretty-path URLs in pages/routes.json.</li>
     <li>
-      Optionally configure branding, tools, or WebVM Kiosk mode in
-      shadow-claw.config.json and portable recipes in .well-known/recipes/.
+      <a href="https://github.com/xt-ml/xcalc/blob/main/README.md#xcalc"
+        >Kiosk guide, WebMCP examples, and build docs</a
+      >
     </li>
-    <li>Push to main — Github Actions builds and deploys automatically.</li>
-  </ol>
-
-  <hr
-    style="
-      margin: 2rem 0;
-      border: 0;
-      border-top: 1px solid var(--shadow-claw-border-color, #2a402e);
-    "
-  />
-
-  <p style="text-align: center; margin-top: 1rem">
-    ➡️ <a href="/main/about/">Next Page</a>
-  </p>
+    <li><a href="https://github.com/xt-ml/xcalc">xcalc kiosk source</a></li>
+    <li>
+      <a
+        href="https://karlherrick.com/2026/12/05/running-linux-inside-the-browser/"
+        >Running Linux inside the browser</a
+      >
+    </li>
+    <li>
+      <a
+        href="https://gist.github.com/kherrick/4f43da385120051069d92f4fbcbd6878"
+        >WebMCP X11 automation example</a
+      >
+    </li>
+  </ul>
 </article>

@@ -1,18 +1,31 @@
-# [ShadowClaw Template](https://xt-ml.github.io/shadow-claw-template/)
+# xcalc
 
-> Starter template for publishing a static site with ShadowClaw as the build engine. Content lives in `pages/main/`; the included GitHub Actions workflow builds and deploys to GitHub Pages.
+> A real Alpine Linux X11 xcalc application running in a browser-based ShadowClaw WebVM kiosk.
+
+## Kiosk
+
+- Live app: https://xt-ml.github.io/xcalc/
+- Portable recipe: https://github.com/xt-ml/xcalc/blob/main/.well-known/recipes/xcalc.recipe.json
+- Source: https://github.com/xt-ml/xcalc
+- Exit with Ctrl+Shift+Alt+K, `?kiosk=0`, or the revealed Open ShadowClaw control.
+- The fallback page's kiosk link returns to a running window or launches xcalc again without reloading the page.
+
+## Capabilities
+
+- Boots Alpine Linux through Unkernel/WebVM and launches the native `xcalc` X11 binary.
+- Uses package networking only for provisioning, then disables guest runtime networking.
+- Persists the appliance disk between visits and self-heals a missing binary.
+- Exposes `vm_status`, `x11_list_windows`, `x11_wait_for_window`, `x11_screenshot`, and `x11_interact` through WebMCP.
+- Supports automated X11 clicks, double-clicks, movement, scrolling, text, key combinations, screenshots, and window close.
 
 ## Docs
 
-- [README](https://xt-ml.github.io/shadow-claw-template/README.md): How the template works and local development
-- [AGENTS.md](https://xt-ml.github.io/shadow-claw-template/AGENTS.md): Conventions for AI agents working on a template site
-
-## Pages
-
-- [Home](https://xt-ml.github.io/shadow-claw-template/main)
-- [About](https://xt-ml.github.io/shadow-claw-template/main/about)
-- [Memory](https://xt-ml.github.io/shadow-claw-template/main/memory)
+- [README](https://xt-ml.github.io/xcalc/README.md): lifecycle, security, kiosk controls, WebMCP API, examples, and development
+- [AGENTS.md](https://xt-ml.github.io/xcalc/AGENTS.md): repository invariants and maintenance commands
+- [Running Linux inside the browser](https://karlherrick.com/2026/12/05/running-linux-inside-the-browser/): background and mobile/X11 demonstration
+- [WebMCP automation example](https://gist.github.com/kherrick/4f43da385120051069d92f4fbcbd6878): complete browser-side X11 loop
 
 ## Related
 
 - [ShadowClaw](https://xt-ml.github.io/shadow-claw/llms.txt)
+- [xeyes](https://xt-ml.github.io/xeyes/)

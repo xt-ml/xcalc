@@ -1,7 +1,7 @@
 {
-  "name": "shadow-claw-template",
+  "name": "shadow-claw-xcalc",
   "version": "1.0.0",
-  "description": "Template repository for creating ShadowClaw-powered progressive web applications and static sites.",
+  "description": "The classic X11 xcalc application packaged as a ShadowClaw WebVM kiosk.",
   "type": "module",
   "scripts": {
     "format": "npx -y prettier -w .",
@@ -9,7 +9,9 @@
   },
   "keywords": [
     "shadow-claw",
-    "template",
+    "xcalc",
+    "x11",
+    "webvm",
     "pwa"
   ],
   "license": "MIT",

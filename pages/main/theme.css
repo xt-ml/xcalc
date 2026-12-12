@@ -1,0 +1,59 @@
+:root,
+:root.light-mode,
+:root.dark-mode,
+body.light-mode,
+body.dark-mode,
+shadow-claw.light-mode,
+shadow-claw.dark-mode {
+  color-scheme: light;
+  --shadow-claw-bg-primary: #ffffff;
+  --shadow-claw-bg-primary-reverse: #172433;
+  --shadow-claw-bg-secondary: #ffffff;
+  --shadow-claw-bg-tertiary: #e7edf4;
+  --shadow-claw-x11-background: #ffffff;
+  --shadow-claw-border-color: #bdc9d6;
+
+  --shadow-claw-accent-color: #365676;
+  --shadow-claw-accent-primary: #365676;
+  --shadow-claw-accent-hover: #233d57;
+  --shadow-claw-accent-secondary: #526b83;
+  --shadow-claw-surface-tint: #526b83;
+  --shadow-claw-on-primary: #ffffff;
+
+  --shadow-claw-text-primary: #172433;
+  --shadow-claw-text-secondary: #384b5e;
+  --shadow-claw-text-tertiary: #52677b;
+  --shadow-claw-link: #24517b;
+  --shadow-claw-link-hover: #173a5a;
+
+  --shadow-claw-success-color: #246344;
+  --shadow-claw-warning-color: #79500d;
+  --shadow-claw-warning: #79500d;
+  --shadow-claw-error-color: #a12e35;
+  --shadow-claw-important-color: #365676;
+  --shadow-claw-on-error: #ffffff;
+  --shadow-claw-hljs-background-color: #172433;
+
+  --shadow-claw-shadow-sm: 0 1px 3px rgba(27, 44, 62, 0.12);
+  --shadow-claw-shadow-md: 0 4px 12px rgba(27, 44, 62, 0.16);
+  --shadow-claw-shadow-lg: 0 16px 40px rgba(27, 44, 62, 0.2);
+
+  --shadow-claw-icon-accent-dark: #233d57;
+  --shadow-claw-icon-body: #365676;
+  --shadow-claw-icon-body-segment: #526b83;
+  --shadow-claw-icon-body-shine: #bdc9d6;
+  --shadow-claw-icon-claw-inner: #384b5e;
+  --shadow-claw-icon-claw-main: #526b83;
+  --shadow-claw-icon-eye: #172433;
+  --shadow-claw-icon-eye-shine: #ffffff;
+}
+
+html,
+body {
+  background-color: var(--shadow-claw-bg-primary);
+  color: var(--shadow-claw-text-primary);
+}
+
+shadow-claw:not(:defined) {
+  background: var(--shadow-claw-bg-primary) !important;
+}

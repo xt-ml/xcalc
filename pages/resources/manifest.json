@@ -1,13 +1,13 @@
 {
-  "background_color": "#121212",
-  "description": "ShadowClaw Template",
+  "background_color": "#ffffff",
+  "description": "The classic X11 xcalc demo running in a browser-based ShadowClaw WebVM kiosk.",
   "display": "standalone",
-  "id": "shadow-claw-template",
-  "name": "ShadowClaw Template",
-  "short_name": "Template",
-  "scope": ".",
-  "start_url": ".",
-  "theme_color": "#121212",
+  "id": "/xcalc/",
+  "name": "xcalc",
+  "short_name": "xcalc",
+  "scope": "/xcalc/",
+  "start_url": "/xcalc/",
+  "theme_color": "#ffffff",
   "share_target": {
     "action": "share/share-target.html",
     "method": "POST",
@@ -109,22 +109,6 @@
       "purpose": "maskable",
       "sizes": "1024x1024",
       "src": "assets/icons/1024.png",
-      "type": "image/png"
-    }
-  ],
-  "screenshots": [
-    {
-      "form_factor": "wide",
-      "label": "ShadowClaw Template Workbench",
-      "sizes": "1024x768",
-      "src": "assets/screenshots/shadow-claw-template-1024x768.png",
-      "type": "image/png"
-    },
-    {
-      "form_factor": "narrow",
-      "label": "ShadowClaw Template Workbench",
-      "sizes": "731x1045",
-      "src": "assets/screenshots/shadow-claw-template-731x1045.png",
       "type": "image/png"
     }
   ]
