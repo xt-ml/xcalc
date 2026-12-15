@@ -83,7 +83,12 @@
     "display": {
       "x11": true,
       "x11Transport": "tcp",
-      "x11Backdrop": false
+      "x11Backdrop": false,
+      "keyboard": {
+        "virtualKeyboard": "auto",
+        "showToggleButton": "auto",
+        "showToolbar": "auto"
+      }
     },
     "audio": {
       "enabled": false
@@ -96,7 +101,7 @@
         "autoHide": true,
         "autoHideDelayMs": 3000,
         "revealOn": "click",
-        "buttons": ["maximize", "fullscreen", "exit"]
+        "buttons": ["keyboard", "maximize", "fullscreen", "exit"]
       },
       "readyWhen": "x11-window",
       "loadingTitle": "Starting xcalc",
