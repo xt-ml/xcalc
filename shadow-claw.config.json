@@ -55,6 +55,9 @@
     "x11_screenshot",
     "x11_interact"
   ],
+  "security": {
+    "workerScriptSrc": ["'wasm-unsafe-eval'", "blob:"]
+  },
   "webvm": {
     "enabled": true,
     "mode": "kiosk",
