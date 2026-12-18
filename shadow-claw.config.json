@@ -50,6 +50,8 @@
   },
   "enabledTools": [
     "vm_status",
+    "vm_list_apps",
+    "vm_launch_app",
     "x11_list_windows",
     "x11_wait_for_window",
     "x11_screenshot",
@@ -87,6 +89,10 @@
       "x11": true,
       "x11Transport": "tcp",
       "x11Backdrop": false,
+      "launcher": {
+        "allowList": [],
+        "showIcons": true
+      },
       "keyboard": {
         "virtualKeyboard": "auto",
         "showToggleButton": "auto",
@@ -104,7 +110,7 @@
         "handle": "notch",
         "handleEdge": "left",
         "autoHide": false,
-        "buttons": ["keyboard", "fullscreen", "exit"]
+        "buttons": ["apps", "keyboard", "fullscreen", "exit"]
       },
       "readyWhen": "x11-window",
       "loadingTitle": "Starting xcalc",
