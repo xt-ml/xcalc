@@ -18,6 +18,10 @@ test("site config targets the GitHub Pages xcalc kiosk", () => {
   assert.equal(config.pwa.scope, "/xcalc/");
   assert.equal(config.pwa.startUrl, "/xcalc/");
   assert.equal(config.webvm.network.provision.netMode, "packages");
+  assert.equal(
+    config.webvm.network.provision.alpineCacheMirror,
+    "https://xt-ml.github.io/xcalc-assets",
+  );
   assert.equal(config.webvm.network.runtime.netMode, "off");
   assert.equal(config.webvm.kiosk.exposeWebMcp, true);
   assert.equal(config.theme.stylesheet, "pages/main/theme.css");
@@ -25,6 +29,28 @@ test("site config targets the GitHub Pages xcalc kiosk", () => {
   assert.equal(config.pwa.themeColor, "#ffffff");
   assert.equal(config.pwa.backgroundColor, "#ffffff");
   assert.match(config.branding.logoSlotHtml, /fill="#365676"/);
+});
+
+test("xcalc recipe pins the supported Alpine aarch64 package versions", () => {
+  const recipe = JSON.parse(
+    readFileSync(
+      resolve(ROOT, ".well-known/recipes/xcalc.recipe.json"),
+      "utf8",
+    ),
+  );
+
+  assert.equal(recipe.target.distroVersion, "v3.25");
+  assert.deepEqual(recipe.target.arch, ["aarch64"]);
+  assert.deepEqual(recipe.repositories, [
+    "https://dl-cdn.alpinelinux.org/alpine/v3.25/main",
+    "https://dl-cdn.alpinelinux.org/alpine/v3.25/community",
+  ]);
+  assert.equal(recipe.packages.apk.at(-1), "xcalc=1.1.3-r0");
+  assert.ok(
+    recipe.packages.apk.every((packageSpec) =>
+      /^[a-z0-9+_.-]+=[A-Za-z0-9+_.~-]+$/.test(packageSpec),
+    ),
+  );
 });
 
 test("kiosk shell uses a readable cool light theme in either color mode", () => {
